@@ -5,21 +5,21 @@
 class GitBy < Formula
   desc "Zero-agent-intrusion PATH Git shim and passive provenance probes for multi-agent workflows"
   homepage "https://github.com/XYZ1024-alt/git-by"
-  version "1.0.0"
+  version "1.0.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/XYZ1024-alt/git-by/releases/download/v1.0.0/git-by_1.0.0_darwin_amd64.tar.gz"
-      sha256 "1cbfaf2f61277fdae3fae98a1056976988d3d9587a4adbdb9f43247971ff883e"
+      url "https://github.com/XYZ1024-alt/git-by/releases/download/v1.0.1/git-by_1.0.1_darwin_amd64.tar.gz"
+      sha256 "e42cea1e194184d898ce123e1e86b320aa56ffb23e48b91a0089caa14184b375"
 
       define_method(:install) do
         bin.install "git-by"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/XYZ1024-alt/git-by/releases/download/v1.0.0/git-by_1.0.0_darwin_arm64.tar.gz"
-      sha256 "7b7f3729317f6ebc88d70998469f720f2875e798d35fc19f47bc0250fb2ff7f1"
+      url "https://github.com/XYZ1024-alt/git-by/releases/download/v1.0.1/git-by_1.0.1_darwin_arm64.tar.gz"
+      sha256 "83386ca75f37e5699652e3d41e841b0b4998cbc858bf4d298667f5bdbc025715"
 
       define_method(:install) do
         bin.install "git-by"
@@ -29,15 +29,15 @@ class GitBy < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/XYZ1024-alt/git-by/releases/download/v1.0.0/git-by_1.0.0_linux_amd64.tar.gz"
-      sha256 "edbeb8d84579c8ed0bf7ba346b986c373782df0ba77d58c925c5bc5b632a54f0"
+      url "https://github.com/XYZ1024-alt/git-by/releases/download/v1.0.1/git-by_1.0.1_linux_amd64.tar.gz"
+      sha256 "1f66cbc093f8560edd7ba37a7c04705d198f7b602ee4848621394098a5195d0e"
       define_method(:install) do
         bin.install "git-by"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/XYZ1024-alt/git-by/releases/download/v1.0.0/git-by_1.0.0_linux_arm64.tar.gz"
-      sha256 "c5270e9e8bba7abf307060b2d059c22c27c572556fe8065c43588561af091143"
+      url "https://github.com/XYZ1024-alt/git-by/releases/download/v1.0.1/git-by_1.0.1_linux_arm64.tar.gz"
+      sha256 "f02513cdf4b770e02026e87b54e736ef8118929dc3ce1228e1be9fd145e0d48e"
       define_method(:install) do
         bin.install "git-by"
       end
